@@ -543,7 +543,7 @@ class ReaderAppWindow(QMainWindow):
         branding_layout = QHBoxLayout()
         branding_layout.setSpacing(10)
         branding_layout.addWidget(
-            self._make_logo_label(self.controller.reader_app_root / "assets" / "mosi-logo.png", "MOSI")
+            self._make_logo_label(self.controller.reader_app_root / "assets" / "mosi-logo.png", "MOSS AI")
         )
         branding_layout.addWidget(
             self._make_logo_label(self.controller.reader_app_root / "assets" / "openmoss-logo.png", "OpenMOSS")
