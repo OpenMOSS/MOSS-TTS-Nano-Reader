@@ -9,13 +9,11 @@
 </p>
 
 <div align="center">
+  <a href="https://www.moss-ai.com/models/moss-tts-nano"><img src="https://img.shields.io/badge/MOSS%20AI-Website-blue?logo=internet-explorer" alt="MOSS AI Website"></a>
   <a href="https://clawhub.ai/luogao2333/moss-tts-voice"><img src="https://img.shields.io/badge/🦞_OpenClaw-Skills-8A2BE2" alt="OpenClaw"></a>
   <a href="https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano"><img src="https://img.shields.io/badge/Huggingface-Models-orange?logo=huggingface&amp"></a>
   <a href="https://modelscope.cn/collections/OpenMOSS-Team/MOSS-TTS-Nano"><img src="https://img.shields.io/badge/ModelScope-Models-lightgrey?logo=modelscope&amp"></a>
-  <a href="https://mosi.cn/#models"><img src="https://img.shields.io/badge/Blog-View-blue?logo=internet-explorer&amp"></a>
   <a href="https://arxiv.org/abs/2603.18090"><img src="https://img.shields.io/badge/Arxiv-2603.18090-red?logo=arxiv&amp"></a>
-  <a href="https://studio.mosi.cn/experiments/moss-tts-nano"><img src="https://img.shields.io/badge/AIStudio-Try-green?logo=internet-explorer&amp"></a>
-  <a href="https://studio.mosi.cn/docs/moss-tts-nano"><img src="https://img.shields.io/badge/API-Docs-00A3FF?logo=fastapi&amp"></a>
   <a href="https://x.com/Open_MOSS"><img src="https://img.shields.io/badge/Twitter-Follow-black?logo=x&amp"></a>
   <a href="https://discord.gg/Xf3aXddCjc"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&amp"></a>
   <a href="./assets/images/wechat.jpg"><img src="https://img.shields.io/badge/WeChat-Join-07C160?logo=wechat&amp;logoColor=white" alt="WeChat"></a>
@@ -23,7 +21,7 @@
 
 [English](README.md) | [简体中文](README_zh.md)
 
-MOSS-TTS-Nano Reader is a local browser webpage reading application built on [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano).
+MOSS-TTS-Nano Reader is an open-source local browser webpage reading application released by [MOSS AI](https://www.moss-ai.com/) and [OpenMOSS](https://openmoss.ai/), built on [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano).
 
 ## News
 
@@ -282,7 +280,7 @@ python server.py
 
 ## Acknowledgements
 
-- Nano Reader is built on top of [**MOSS-TTS-Nano**](https://github.com/OpenMOSS/MOSS-TTS-Nano) and [**MOSS-Audio-Tokenizer-Nano**](https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano) from the OpenMOSS team.
+- Nano Reader is built on top of [**MOSS-TTS-Nano**](https://github.com/OpenMOSS/MOSS-TTS-Nano) and [**MOSS-Audio-Tokenizer-Nano**](https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano) from [OpenMOSS](https://openmoss.ai/).
 - The browser-reader skeleton and original interaction flow were adapted from [lukasmwerner/pocket-reader](https://github.com/lukasmwerner/pocket-reader.git). We thank the original author for open-sourcing that project structure.
 
 ## License
@@ -296,7 +294,7 @@ If you use the MOSS-TTS work in your research or product, please cite:
 ```bibtex
 @misc{openmoss2026mossttsnano,
   title={MOSS-TTS-Nano},
-  author={OpenMOSS Team},
+  author={OpenMOSS},
   year={2026},
   howpublished={GitHub repository},
   url={https://github.com/OpenMOSS/MOSS-TTS-Nano}
